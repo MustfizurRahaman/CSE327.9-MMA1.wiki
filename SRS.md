@@ -141,7 +141,7 @@ The implementation of the medicine detection from prescription’s picture will 
 2. **Failure:** Display massage-
   * “Your file format is not in jpg or png. Please upload a image with right format.” 
 
-**TITLE:** Detecting Handwriting from prescription image
+**TITLE:** Detecting Handwriting from prescription image.
 **DESCRIPTION:** User’s uploaded picture of his medicine prescription will be analyzed through the system to detect the name of the prescribed medicines, for which we will be using datasets to detect the name of the medicine written in user’s prescription.
 **DEPENDS:**
 Confirmation-
