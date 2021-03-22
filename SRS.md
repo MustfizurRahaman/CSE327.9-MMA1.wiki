@@ -120,5 +120,46 @@ These might include:
 
 
 ### 2.6 Assumption & Dependencies
-The implementation of the medicine detection from prescription’s picture will depend on the proper implementation of the OCR model and api. The proper implementation of the project will also depend on the equal participation of all the members of the team.  
+The implementation of the medicine detection from prescription’s picture will depend on the proper implementation of the OCR model and API. The proper implementation of the project will also depend on the equal participation of all the members of the team.  
 
+
+
+# Chapter 3
+
+## Requirements
+
+### 3.1 Functional Requirements
+
+**TITLE:** User image upload from storage
+
+**DESCRIPTION:** User will have an option to upload his prescription. He will see a rectangle box with image upload option. Clicking that “Upload image” option, a window will open up, the storage directory. From there s/he has to browse throw the folder and select the image of his prescription. S/he will have the choice to upload an image with the file format of either a jpg or png file from his/her device. 
+
+**DEPENDS:**
+  Confirmation -
+1. **Success:** The uploaded image will be shown in that rectangle box. 
+  * Image uploaded.
+2. **Failure:** Display massage-
+  * “Your file format is not in jpg or png. Please upload a image with right format.” 
+
+**TITLE:** Detecting Handwriting from prescription image
+**DESCRIPTION:** User’s uploaded picture of his medicine prescription will be analyzed through the system to detect the name of the prescribed medicines, for which we will be using datasets to detect the name of the medicine written in user’s prescription.
+**DEPENDS:**
+Confirmation-
+1. **Success:** text from the image and available information would display. 
+  * The name of the medicines that are detected are ….
+2. **Failure:** Display massage: 
+  * a. Your file format is not in jpg or png. Please upload the correct image.
+  * b. Name of the medicine is not clear enough to detect. Please upload a clear image.
+3. **Warning:** Display message:
+  * Not all medicine names were detected.
+
+
+**TITLE:** Capturing Image via device camera
+**DESCRIPTION:** User’s will be able to take instant image of his prescription to upload as well. This option will ask his devices permission to use the camera, then once the permission is granted, he’ll be able to take picture of his prescription and it’ll be automatically selected to be uploaded.
+**DEPENDS: **
+ Confirmation- 
+1. **Success:** The uploaded image will be shown in that rectangle box. 
+  * Image uploaded.
+2. **Failure:** Display massage: 
+  * a. Camera use permission not granted.
+  * b. System camera not working/not supported. 
