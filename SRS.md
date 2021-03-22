@@ -78,3 +78,47 @@ Customers will be the main user of the system. They will able to-
 * Buy medicines 
 * Pay for medicines using online payment system 
 
+
+### 2.3 User Needs 
+Here the need of the user is to find the drug/medicine they have been prescribed. Our system will help to find them those drugs and save their valuable time in that process. To help the user in the process we will implement things like: 
+
+* User Friendly: We will make sure to design a user-friendly interface so that our webapp is easy and intuitive to use.   
+* Seamless Experience: We will design our website to make sure that existing users can find their already prescribed and bought medicines with ease. We will also implement functions for user to find drugs in a simpler way. 
+* Information: We will be providing necessary information of the medicine a user is going to buy. This will help the user make sure that they are buying the right medicine. 
+* Features: How functions will be implemented. Our systems will have simple features so that customers can easily find and buy their prescribed medicines. Here is the list of features we will be implementing in our web app- 
+
+1. User Registration.
+2. Login/logout/ User search.
+3. System search/delete.
+4. Capturing Picture.
+5. Uploading pictures from device memory.
+6. Showing medicine description.
+7. Detecting handwriting.
+8. Payment option
+9. Confirmation of Payment and Sending confirmation email.
+10. Add/delete items in Cart.
+
+
+### 2.4 Operating Environment
+Operating environment for our web app is listed as below: 
+* Distributed Database.
+* Database: MySQL.
+* Language: HTML, CSS, Python, JavaScript.
+* Framework: Flask.
+* Coding Environment: VScode, Notepad++.
+
+### 2.5 Constraints
+These might include: 
+* The system should be developed using Python and MySQL(database) for back end. 
+* The system should be developed using Flask as the framework.
+* The system should be developed using technologies as HTML, CSS, JavaScript for front end. 
+* The system has limitation for a customer who want to find and buy his medicines, they need to register and log in to our web app first to be able to find and buy medicine.
+* User will need to upload or take a picture of the prescription to be able to find medicine in the web app.
+* System won’t be able to backup all the photos a customer has uploaded due to limitation of the server storage. 
+* Customer will need to enter valid credit card information to process the online payment system. 
+* Admins can delete as user profile/account.
+
+
+### 2.6 Assumption & Dependencies
+The implementation of the medicine detection from prescription’s picture will depend on the proper implementation of the OCR model and api. The proper implementation of the project will also depend on the equal participation of all the members of the team.  
+
