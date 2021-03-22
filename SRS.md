@@ -154,7 +154,7 @@ Confirmation-
   * Not all medicine names were detected.
 
 
-**TITLE:** Capturing Image via device camera
+**TITLE:** Capturing Image via device camera.
 **DESCRIPTION:** User’s will be able to take instant image of his prescription to upload as well. This option will ask his devices permission to use the camera, then once the permission is granted, he’ll be able to take picture of his prescription and it’ll be automatically selected to be uploaded.
 **DEPENDS: **
  Confirmation- 
