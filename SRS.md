@@ -1,5 +1,4 @@
-# Software Requirements Specification
-# For Online Medicine Service
+# Software Requirements Specification For MedTech
 
 
 
@@ -8,6 +7,7 @@
 * Md. Hasnat Alam
 * Ilmiat Farhana
 * Mustafizur Rahaman  
+* Ayanty Devi
 
 
 **Department of Computer Science & Engineering,**
@@ -139,23 +139,27 @@ The implementation of the medicine detection from prescription’s picture will 
 1. **Success:** The uploaded image will be shown in that rectangle box. 
   * Image uploaded.
 2. **Failure:** Display massage-
-  * “Your file format is not in jpg or png. Please upload a image with right format.” 
+  * “Your file format is not in jpg or png. Please upload a image with right format.”
+ 
 
 **TITLE:** Detecting Handwriting from prescription image.
+
 **DESCRIPTION:** User’s uploaded picture of his medicine prescription will be analyzed through the system to detect the name of the prescribed medicines, for which we will be using datasets to detect the name of the medicine written in user’s prescription.
 **DEPENDS:**
 Confirmation-
-1. **Success:** text from the image and available information would display. 
+**1.** **Success:** text from the image and available information would display. 
   * The name of the medicines that are detected are ….
-2. **Failure:** Display massage: 
+**2.** **Failure:** Display massage: 
   * a. Your file format is not in jpg or png. Please upload the correct image.
   * b. Name of the medicine is not clear enough to detect. Please upload a clear image.
-3. **Warning:** Display message:
+**3.** **Warning:** Display message:
   * Not all medicine names were detected.
 
 
 **TITLE:** Capturing Image via device camera.
+
 **DESCRIPTION:** User’s will be able to take instant image of his prescription to upload as well. This option will ask his devices permission to use the camera, then once the permission is granted, he’ll be able to take picture of his prescription and it’ll be automatically selected to be uploaded.
+
 **DEPENDS: **
  Confirmation- 
 1. **Success:** The uploaded image will be shown in that rectangle box. 
