@@ -136,10 +136,10 @@ The implementation of the medicine detection from prescription’s picture will 
 
 **DEPENDS:**
   Confirmation -
-1. **Success:** The uploaded image will be shown in that rectangle box. 
-  * Image uploaded.
-2. **Failure:** Display massage-
-  * “Your file format is not in jpg or png. Please upload a image with right format.”
+**1. Success:** The uploaded image will be shown in that rectangle box. 
+   **"Image uploaded."**
+**2. Failure:** Display massage-
+  ** “Your file format is not in jpg or png. Please upload a image with right format.”**
  
 
 **TITLE:** Detecting Handwriting from prescription image.
