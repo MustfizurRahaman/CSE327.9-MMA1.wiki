@@ -1,1 +1,1 @@
-Welcome to the online medicine service wiki!
+Welcome to the MedTech wiki!
