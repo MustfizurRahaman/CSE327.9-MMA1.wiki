@@ -1,4 +1,4 @@
-# Software Requirements Specification For MedTech
+# Software Requirements Specification For Life Pharma
 
 
 
