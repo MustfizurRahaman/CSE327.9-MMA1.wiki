@@ -1,1 +1,1 @@
-Welcome to the MedTech wiki!
+Welcome to the Life Pharma wiki!
