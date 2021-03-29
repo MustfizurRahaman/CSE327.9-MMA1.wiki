@@ -14,7 +14,7 @@
 ![Capture_Image](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/main/Capture%20Image.jpg)
 
 
-**Most Recent Search**
+**Most Recent Search:**
 ![Most_recent_search](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/main/Most%20Recent%20Search.jpg)
 
 **Checkout:**
