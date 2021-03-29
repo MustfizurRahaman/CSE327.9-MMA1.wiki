@@ -1,7 +1,7 @@
 # UI Design
 
 Registration 
-![Registration](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/7c7c0d2ee3d907880814c48868079419f083691c/Sign%20in.jpg)
+![signup](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/7c7c0d2ee3d907880814c48868079419f083691c/Sign%20up.jpg)
 
 Login 
 ![Login](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/7c7c0d2ee3d907880814c48868079419f083691c/Sign%20in.jpg)
