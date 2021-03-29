@@ -1,10 +1,10 @@
-# UI Design
+# User Interface
 
-Registration 
+**Registration:**
 ![signup](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/7c7c0d2ee3d907880814c48868079419f083691c/Sign%20up.jpg)
 
-Login 
+**Login:**
 ![Login](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/7c7c0d2ee3d907880814c48868079419f083691c/Sign%20in.jpg)
 
-Upload Image and Detect the word 
+**Upload Image and Detect the word:** 
 ![Upload_image_detectword](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/7c7c0d2ee3d907880814c48868079419f083691c/Upload%20img%20&%20detect%20word.jpg)
