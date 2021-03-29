@@ -216,6 +216,6 @@
 2.	User device has a working camera. 
 
 **Postcondition:**
-Successful: Show the file name in the uploading image box. 
-Unsuccessful: Picture was not captured.
-Exception: Stay at the same page if possible. 
+1.	Successful: Show the file name in the uploading image box. 
+2.	Unsuccessful: Picture was not captured.
+3.	Exception: Stay at the same page if possible. 
