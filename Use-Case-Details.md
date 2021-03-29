@@ -168,3 +168,54 @@
 2. Unsuccessful - Couldn’t logged out successfully, showing error.
 
 3. Exception: Stay in same page if possible. 
+
+
+
+### Use Case Name: Most Recent Search
+
+**Actor:**  User
+
+**Scenario:**
+1.	User is logged in.
+2.	User clicks on the textbox related to the search.
+3.	The textbox expands like a floating window, adding 5 rows below the textbox.
+4.	In those rows, the top 5 things that are searched by the users will be shown.
+
+**Exception:**
+1.	Not logged in.
+2.	No records of search before this user.
+3.	No Database connection. 
+
+**Precondition:**
+1.	User has a device with internet connection.
+2.	 User is logged in and in homepage.
+
+**Postcondition:**
+1.	Successful: User is able to see the most recent searches.
+2.	Unsuccessful: Show nothing but the textbox for user to type in.  
+3.	Exception: Stay on the same page. 
+
+
+
+###Use Case Name: Capturing Image
+
+**Actor:**  User 
+
+**Scenario:**
+1.	User can view the “Capture Image” button at the left side of the “Upload” button. 
+2.	User clicks the “Capture Image” button and the OS the user is using will ask permission to use the devices camera. 
+3.	User will then capture image through the device camera.
+4.	The captured will then be shown in the uploading box. 
+
+**Exception:**
+1.	Device does not have camera. 
+2.	User not giving permission to use his camera. 
+
+**Precondition:**
+1.	User has a device with internet connection.
+2.	User device has a working camera. 
+
+**Postcondition:**
+Successful: Show the file name in the uploading image box. 
+Unsuccessful: Picture was not captured.
+Exception: Stay at the same page if possible. 
