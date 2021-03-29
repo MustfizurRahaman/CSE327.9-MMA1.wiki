@@ -18,7 +18,7 @@
 ![Most_recent_search](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/main/Most%20Recent%20Search.jpg)
 
 **Checkout:**
-![Checkout and Payment Methods:](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/375c1f04587707f93196a0f6590ec71305f5a7a5/1.JPG)
+![Checkout and Payment Methods](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/375c1f04587707f93196a0f6590ec71305f5a7a5/1.JPG)
 
 **Payment Details:**
 ![Payment Details](https://github.com/MustfizurRahaman/CSE327.9-MMA1/blob/375c1f04587707f93196a0f6590ec71305f5a7a5/2%20(2).JPG)
