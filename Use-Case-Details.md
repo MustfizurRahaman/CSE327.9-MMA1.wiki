@@ -215,7 +215,49 @@
 1.	User has a device with internet connection.
 2.	User device has a working camera. 
 
-**Postcondition:**
+**Post Condition:**
 1.	Successful: Show the file name in the uploading image box. 
 2.	Unsuccessful: Picture was not captured.
 3.	Exception: Stay at the same page if possible. 
+
+
+###  Use Case Name:  Payment Option
+
+**Actor:** User
+
+**Scenario:** User will be able to pay through online payment service. Here we will build paypal payment system. It is easier to pay through paypal. User will be able to redirected to his paypal account and buy things from cart. He will receive a confirmation message and after accepting it the bill will be paid from his account.
+
+**Exception:**
+1. “ Wrong- password”
+2.  “Not enough balance.”
+
+**Precondition:** User have to have the paypal account.
+
+**Post Condition:**
+
+Success: 
+1. Payment is done.
+2. Current balance will be shown.
+
+
+### Use Case Name: Confirmation of payment
+
+**Actor:** User, Web App
+
+**Scenario:** When the payment is done, user will get a confirmation mail link. After clicking in the link he will be redirected to paypal account. There he will see the cart and the “payment through paypal” option. After clicking it, the payment will be done and he will also get an email that payment is done through his account.
+
+**Exception:**
+ “You do not have sufficient balance.”
+
+**Precondition:**  Paypal should be linked with his email. 
+
+**Post Condition:**
+
+Success:  
+
+1. Payment confirmation.
+
+2. Payment is processing.
+
+3. Payment done.
+
