@@ -1,14 +1,14 @@
 
 # Use Case Details 
 
-### Use Case Name:: Create Account
+### Use Case Name: Create an Account
 
 **Actor:**  User 
 
 **Scenario:**
 1. Users can view the registration window. 
-2. Users give the email Id , password and confirmation password in the appropriate box. 
-3. Users click the “Done” button.  
+2. Users give username, email Id , password and confirmation password in the appropriate box. 
+3. Users click the “Register” button.  
 4. Store one user account in the database. 
 
 **Exception:** 
@@ -21,59 +21,10 @@
 1. User has a device with internet connection. 
 2. URL of  Create  Account page. 
 
-**Postcondition :**
+**Post Condition :**
 1. Successful : Create a User account successfully.
 2. Unsuccessful : Don’t create a User account and stay at the same page and stay at the same page with an error message.  
 3. Exception: Stay on the same page. 
-
-### Use Case Name: Upload an Image 
-**Actor:** User
-
-**Scenario:** 
-1. User can view the Upload button at the home page. 
-2. User click the upload button and two buttons will appear “Capture Image” and “Browse”. 
-3. User clicks the “Browse” button and the user will view his/her file directory. 
-4. User will select just one “png” or “jpg” file and click the select button. 
-5. User will view the file name in the uploading  box. 
-
-**Exception:** 
-1.File format is not “jpg” or “png”. 
-2.No Database connection. 
-3.Device has no file directory.
-
-**Precondition:** 
-1. Users have a registered account. 
-2. User has a device with internet connection.
-3. Users have the url of the webapp. 
-
-**Postcondition:** 
-1. Successful: Show the file name in the uploading image box. 
-2. Unsuccessful: show the message file format doesn't match.
-3. Exception: Stay at the same page if possible. 
-
-### Use Case Name: Detect Handwritten word 
-
-**Actor:** User
-
-**Scenario:** 
-1. User will click the detect the name option after upload or capture the pictures. 
-2. System will call the api of OCR. 
-3. The predicted word will be shown below the upload image box. 
-
-**Exception:** 
-1. No internet Connection. 
-2. Blank image. 
-3. User doesn’t give any image. 
-
-**Precondition:** 
-1. User must have a registered account. 
-2. User upload a proper image of one word. 
-3. Users have the url of the webapp. 
- 
-**Postcondition:** 
-1. Successful: Show the predicted medicine name below the uploading box. 
-2. Unsuccessful: show the message file format doesn't match.
-3. Exception: Stay at the same page if possible. 
 
 
 ### Use Case Name: User Login to the System 
@@ -112,29 +63,54 @@
 
 
 
-### Use Case Name: Logging out
+### Use Case Name: Upload an Image 
+**Actor:** User
+
+**Scenario:** 
+1. User can view the Upload button at the home page. 
+2. User click the upload button and two buttons will appear “Capture Image” and “Browse”. 
+3. User clicks the “Browse” button and the user will view his/her file directory. 
+4. User will select just one “png” or “jpg” file and click the select button. 
+5. User will view the file name in the uploading  box. 
+
+**Exception:** 
+1.File format is not “jpg” or “png”. 
+2.No Database connection. 
+3.Device has no file directory.
+
+**Precondition:** 
+1. Users have a registered account. 
+2. User has a device with internet connection.
+3. Users have the URL of the web app. 
+
+**Post Condition:** 
+1. Successful: Show the file name in the uploading image box. 
+2. Unsuccessful: show the message file format doesn't match.
+3. Exception: Stay at the same page if possible. 
+
+### Use Case Name: Detect Handwritten word 
 
 **Actor:** User
 
-**Scenario:**  Clicking on log out button.
+**Scenario:** 
+1. User will click the detect the name option after upload or capture the pictures. 
+2. System will call the API of OCR. 
+3. The predicted word will be shown below the upload image box. 
 
-**Exception:**
+**Exception:** 
+1. No internet Connection. 
+2. Blank image. 
+3. User doesn’t give any image. 
 
-1. Required “log out” button not found.
-
-2. No directory.
-
-**Precondition:**
-
-1. Log out button on web page.
-
-**Post Condition:**
-
-1. Successful - Logged out from the system.
-
-2. Unsuccessful - Couldn’t logged out successfully, showing error.
-
-3. Exception: Stay in same page if possible. 
+**Precondition:** 
+1. User must have a registered account. 
+2. User upload a proper image of one word. 
+3. Users have the URL of the web app. 
+ 
+**Post Condition:** 
+1. Successful: Show the predicted medicine name below the uploading box. 
+2. Unsuccessful: show the message file format doesn't match.
+3. Exception: Stay at the same page if possible. 
 
 
 
@@ -167,3 +143,28 @@
 2. Unsuccessful - Couldn’t able to search, delete, add and update.
 
 3. Exception - Stay in same page if possible.
+
+
+### Use Case Name: Logging out
+
+**Actor:** User
+
+**Scenario:**  Clicking on log out button.
+
+**Exception:**
+
+1. Required “log out” button not found.
+
+2. No directory.
+
+**Precondition:**
+
+1. Log out button on web page.
+
+**Post Condition:**
+
+1. Successful - Logged out from the system.
+
+2. Unsuccessful - Couldn’t logged out successfully, showing error.
+
+3. Exception: Stay in same page if possible. 
