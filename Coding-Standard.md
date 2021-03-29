@@ -1,4 +1,4 @@
-# Coding Standards: (Phython)
+# Coding Standards: (Python)
 
 ### Naming Conventions:
 
