@@ -197,7 +197,7 @@
 
 
 
-###Use Case Name: Capturing Image
+### Use Case Name: Capturing Image
 
 **Actor:**  User 
 
