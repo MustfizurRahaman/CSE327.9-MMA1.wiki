@@ -1,4 +1,4 @@
-**Date/Location:** 27-March-2020, Messenger Call
+**Date/Location:** 27-March-2020, Google Meet
 
 ***
 
