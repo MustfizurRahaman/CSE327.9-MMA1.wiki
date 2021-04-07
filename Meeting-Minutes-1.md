@@ -10,7 +10,7 @@
 Decisions
 =========
 * **Python** Programming Language is selected for the project.
-* --------- is selected as a Frame Work.
+* Flask is selected as a Frame Work.
 
 Actions
 =======
