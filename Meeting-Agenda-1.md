@@ -1,8 +1,8 @@
-Date/Location: 08-March-2021, Messenger Call
+**Date/Location:** 08-March-2021, Messenger Call
 
 ***
 
-Information Updates/Reminders
+**Information Updates/Reminders**
 
 =====================
 *	The next 6-8 weeks, we are going to work on a project.
@@ -12,7 +12,7 @@ Information Updates/Reminders
 
 ***
 
-Decisions Needed
+**Decisions Needed**
 
 ============
 
@@ -22,7 +22,7 @@ Decisions Needed
 
 ***
 
-General Items
+**General Items**
 
 =========
 
