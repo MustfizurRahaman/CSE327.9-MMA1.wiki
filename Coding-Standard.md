@@ -65,15 +65,16 @@ Uses four spaces for indentation by default.
 
 **Example:**
 
-Def foo():
+  Def foo():
+      
+    Print(“Hi”)
+ 
+    If is_true:
 
-     Print(“Hi”)
+      Print(“true”)
 
-     If is_true:
-           Print(“true”)
+    If is_false:
+    
+      Print(“false”)
 
-     If is_false:
-           Print(“false”)
-
-
-Print(“done”)
+    Print(“done”)
