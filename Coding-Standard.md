@@ -1,20 +1,25 @@
 # Coding Standards: (Python)
 
-### Naming Conventions:
+## Naming Conventions:
 
 ### Variable Name:
 Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**.
 
 **Example:**
 
+```
 work_is_done_by
 
 students_name
+```
 
 For Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention)
 
-Examples is_infected = True
+**Example:**
 
+```
+is_infected = True
+```
 
 ### Constants Name:
 
@@ -22,10 +27,11 @@ Constants are usually defined on a module level and written in all capital lette
 
 **Example:**
 
+```
 MAX_OVERFLOW
 
 TOTAL
-
+```
 
 ### Method Name:
 
@@ -33,10 +39,11 @@ Method name should in lower case. For multiple word variable the should in **�
 
 **Example:**
 
+```
 def say_hello():
 
 ….print("Hello World")
-
+```
 
 ### Package and Module Names:
 
@@ -49,10 +56,11 @@ Class names should normally use the **Pascal Casing** convention.
 
 **Example:**
 
+```
 class MyMoney:
 
 ….spent_money = 500
-
+```
 
 ### Exception Names:
 
@@ -65,6 +73,7 @@ Uses four spaces for indentation by default.
 
 **Example:**
 
+```
 Def foo():
       
     Print(“Hi”)
@@ -78,3 +87,4 @@ Def foo():
         Print(“false”)
 
     Print(“done”)
+```
