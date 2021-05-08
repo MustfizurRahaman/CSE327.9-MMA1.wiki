@@ -90,11 +90,11 @@ Here the need of the user is to find the drug/medicine they have been prescribed
 * Features: How functions will be implemented. Our systems will have simple features so that customers can easily find and buy their prescribed medicines. Here is the list of features we will be implementing in our web app- 
 
 1. User Registration.
-2. Login/logout/ User search.
+2. Login/logout.
 3. System search/delete.
-4. Capturing Picture.
-5. Uploading pictures from device memory.
-6. Showing medicine description.
+4. Showing medicine description.
+5. Capturing Picture.
+6. Uploading pictures from device memory.
 7. Detecting handwriting.
 8. Payment option
 9. Confirmation of Payment and Sending confirmation email.
@@ -103,11 +103,11 @@ Here the need of the user is to find the drug/medicine they have been prescribed
 
 ### 2.4 Operating Environment
 Operating environment for our web app is listed as below: 
-* Distributed Database.
-* Database: MySQL.
-* Language: HTML, CSS, Python, JavaScript.
+* Language: Python, HTML, CSS, JavaScript, Bootstrap.
 * Framework: Flask.
-* Coding Environment: VScode, Notepad++.
+* Distributed Database.
+* Database: Flask_SQLAlchemy.
+* Coding Environment: Visual Studio Code, PyCharm, Notepad++.
 
 ### 2.5 Constraints
 These might include: 
@@ -132,49 +132,208 @@ The implementation of the medicine detection from prescription’s picture will 
 
 ### 3.1 Functional Requirements
 
+### 1)
+
+**TITLE:** User Registration
+
+**DESCRIPTION:** After a user clicked on registration option, then he/she should be able to
+visit the registration from. The user must provide his/her name, email address and
+password. Furthermore, the user must confirm their email address and password. If there have
+may user names in one then create different user name manually. The register information is
+stored on the database and in future the user will be logged in using these email address and
+password.
+
+**DEPENDS:** Index Page
+
+**Confirmation:**
+1. **Success:** registered account and refer to login page.
+
+      a. **"Your registration successful"**
+
+2. **Failure:** Display massage-
+
+     a. **“Email address is already registered”**
+
+     b. **“Your email address doesn’t match. Try again”**
+
+     c. **“Your password doesn’t match. Try again”**
+
+     d. **“You can’t give black information. Please fill up every information”**
+
+     e. **“Password must be 6 character”**
+
+### 2)
+
+**TITLE:** User log in
+
+**DESCRIPTION:** After successfully register a user should be able to log in to the system.
+Ones a user logged in to the system next time he can log in automatically. If he/she try
+from new browser he/she has to clicked in login menu and put their register email and
+password. After login a user should see the upload photo option and his order history. He
+could upload any photo and extract the text from that.
+
+**DEPENDS:** User Registration
+
+**Confirmation:**
+
+1. **Success:** Valid user logged in and refer to home page.
+
+     a. **“Remember me ” ticked- store cookie and automatic login next time.**
+
+     b. **“Remember me” not ticked- force login next time.**
+
+2. **Failure:** Display message-
+
+     a. **“Incorrect email or password. Try again.”**
+
+### 3)
+
+**TITLE:** User image upload and search
+
+**DESCRIPTION:** At home page user should see a rectangle box with upload option. After
+click that option he/she could choose a JPG or PNG file from his/her device. After finish the
+uploading he/ she has to click the search button bellow the box. Then the text from that
+image(1 word) will be shown and related information regarding that word(medicine name)
+will also be shown.
+
+**DEPENDS:** User log in
+
+**Confirmation:**
+1. **Success:** Text from the image and available information would display.
+
+    a. **“Your medicine name is ”**
+
+2. **Failure:** Display massage-
+
+    a. **“Your file format is not in JPG or PNG. Please upload the correct image.”**
+
+    b. **“This medicine information is not available in our database.”**
+
+### 4)
+
+**TITLE:** Showing Medicine Description
+
+**DESCRIPTION:** Customer can view this after clicking on the medicine details. This will show all the
+information about the medicine. It will include information like – dosage, treatability, side effect,
+medicine components etc. It will depend on the search result of the customer.
+
+**DEPENDS:** Search
+
+### 5)
+
+**TITLE:** Add/Delete Items in Cart
+
+**DESCRIPTION:** every customer will have a unique cart, where he/she will be able to add or delete items. It
+will be a small size floating button showing the number of items in the cart and total expense only. This
+will help customer to add more item to the cart. Customer can check out once his/her shopping is done
+and then the system will give the user a detailed view of the cart with prices of the medicine and the
+added total of the expense. It will also provide him the payment option.
+
+**DEPENDS:** User Registration
+
+**Confirmation:**
+
+**1.** If a user add item to the cart –
+
+   a. **“Item added successfully!”.**
+
+**2.** If a user deletes an item from the cart –
+
+   a. **“Item removed”.**
+
+**3.** If a user delete all items from the cart –
+
+   a. **“The cart is empty.”**
+
+### 6)
+
 **TITLE:** User image upload from storage
 
-**DESCRIPTION:** User will have an option to upload his prescription. He will see a rectangle box with image upload option. Clicking that “Upload image” option, a window will open up, the storage directory. From there s/he has to browse throw the folder and select the image of his prescription. S/he will have the choice to upload an image with the file format of either a jpg or png file from his/her device. 
+**DESCRIPTION:** User will have an option to upload his prescription. He will see a rectangle box with image upload option. Clicking that “Upload image” option, a window will open up, the storage directory. From there s/he has to browse throw the folder and select the image of his prescription. S/he will have the choice to upload an image with the file format of either a JPG or PNG file from his/her device. 
 
-**DEPENDS:**
-  Confirmation -
+**DEPENDS:** Home page
+
+**Confirmation:**
 1. **Success:** The uploaded image will be shown in that rectangle box. 
    **"Image uploaded."**
 2. **Failure:** Display massage-
-  **“Your file format is not in jpg or png. Please upload a image with right format.”**
+  **“Your file format is not in JPG or PNG. Please upload a image with right format.”**
  
+### 7)
 
 **TITLE:** Detecting Handwriting from prescription image.
 
 **DESCRIPTION:** User’s uploaded picture of his medicine prescription will be analyzed through the system to detect the name of the prescribed medicines, for which we will be using datasets to detect the name of the medicine written in user’s prescription.
 
-**DEPENDS:**
-Confirmation -
+**DEPENDS:** User image upload from storage, Capturing Image via device camera.
+
+**Confirmation:**
 1. **Success:** text from the image and available information would display. 
   **"The name of the medicines that are detected are …."**
-2. **Failure:** Display massage-
+2. **Failure:** Display message-
 
-   a. **"Your file format is not in jpg or png. Please upload the correct image."**
+   a. **"Your file format is not in JPG or PNG. Please upload the correct image."**
 
    b. **"Name of the medicine is not clear enough to detect. Please upload a clear image."**
 
 3. **Warning:** Display message-
    **"Not all medicine names were detected."**
 
+### 8)
 
 **TITLE:** Capturing Image via device camera.
 
 **DESCRIPTION:** User’s will be able to take instant image of his prescription to upload as well. This option will ask his devices permission to use the camera, then once the permission is granted, he’ll be able to take picture of his prescription and it’ll be automatically selected to be uploaded.
 
-**DEPENDS:**
- Confirmation - 
+**DEPENDS:** Home page
+
+ **Confirmation:**
 1. **Success:** The uploaded image will be shown in that rectangle box. 
    **"Image uploaded."**
-2. **Failure:** Display massage-
+2. **Failure:** Display message-
  
    a. **"Camera use permission not granted."**
 
    b. **"System camera not working/not supported."** 
+
+### 9)
+
+**TITLE:** Payment Option
+
+**DESCRIPTION:** User will be able to pay through online payment service. Here we will build paypal payment system. It is easier to pay through paypal. User will be able to redirected to his paypal account and buy things from cart. He will receive a confirmation message and after accepting it the bill will be paid from his account.
+
+**DEPENDS:** User have to have the paypal account.
+
+**Confirmation:**
+1. **Success:** Payment is done.
+
+    a. **Current balance will be shown.**
+
+2. **Failure:** Display message-
+
+    a. **“Wrong password”**
+
+    b. **“Not enough balance”**
+
+### 10)
+
+**TITLE:** Confirmation of payment
+
+**DESCRIPTION:** When the payment is done, user will get a confirmation mail link. After clicking in the link he will be redirected to paypal account. There he will see the cart and the “payment through paypal” option. After clicking it, the payment will be done and he will also get an email that payment is done through his account.
+
+**DEPENDS:** Paypal should be linked with his Gmail.
+ 
+**Confirmation:**
+
+1. **Success:** 
+
+   a. **Payment confirmation.**
+
+   b. **Payment is processing.**
+
+   c. **Payment done.**    
+  
+2. **Failure:** Display message- **“You do not have sufficient balance.”**
 
 
 ### 3.2 Non Functional Requirements
@@ -191,3 +350,14 @@ Confirmation -
 
 **Safety Requirements:**
 * System use must not cause any harm to human users.
+
+
+# Appendix A
+
+## Glossary
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+
+**PNG:** Portable Network Graphics(PNG) is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).
+
+**JPG:** JPEG or JPG is a commonly used method of lossy compression for digital images, particularly for those images produced by digital photography. The degree of compression can be adjusted, allowing a selectable trade-off between storage size and image quality.
